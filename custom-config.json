@@ -1,0 +1,43 @@
+{
+  "theme": "ice",
+  "defaultShape": "tree",
+  "lighting": {
+    "photoCount": 8
+  },
+  "photos": [
+    {
+      "src": "/photos/photo-01.jpg",
+      "title": "2e3b4ac18f8eff6763866ec68a148862"
+    },
+    {
+      "src": "/photos/photo-02.jpg",
+      "title": "97a7c2ecf8ee407a6c87bc3800766948"
+    },
+    {
+      "src": "/photos/photo-03.jpg",
+      "title": "356e2fc8567f29f6b304358e38e751f9"
+    },
+    {
+      "src": "/photos/photo-04.jpg",
+      "title": "6698D6C8-C7C1-4B60-81A0-766F48C0FBCD_1_105_c"
+    },
+    {
+      "src": "/photos/photo-05.jpg",
+      "title": "adbe089f2b8428debd4d951ff9a951c5"
+    },
+    {
+      "src": "/photos/photo-06.jpg",
+      "title": "BBCA672E-7286-4931-ADBB-68DB3B99D7B9_1_105_c"
+    },
+    {
+      "src": "/photos/photo-07.jpg",
+      "title": "be9790c872e6f5b48e4b3e9619e3f47c"
+    },
+    {
+      "src": "/photos/photo-08.jpg",
+      "title": "CFE9814F-0292-4D44-AC4B-605C86EB9116_1_105_c"
+    }
+  ],
+  "configVersion": "1797931222398",
+  "headline": "礼物标题"
+}
